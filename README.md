@@ -13,4 +13,4 @@ Sitio web estático en español con recomendaciones para prevenir el golpe de ca
 
 No requiere dependencias ni paso de compilación. El directorio raíz del repositorio contiene `index.html`, por lo que puede publicarse directamente como sitio estático en Vercel.
 
-Las recomendaciones enlazan fuentes oficiales del Minsa y ENFEN. Las fotografías de los paneles de edad se sirven desde Unsplash y tienen una alternativa local si no cargan.
+Las recomendaciones enlazan fuentes oficiales del Minsa y ENFEN. Las fotografías de los paneles de edad se sirven desde Unsplash; la portada guardada en `assets/` se usa como alternativa publicada desde GitHub si una imagen externa no carga.

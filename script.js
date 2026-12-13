@@ -33,6 +33,7 @@ const careContent = {
 
 const tabs = [...document.querySelectorAll('.age-tab')];
 const photo = document.getElementById('carePhoto');
+const publishedCover = 'https://raw.githubusercontent.com/Fabyvalencia/calma-golpe-calor-peru/main/assets/familia-sombra.png';
 function selectAge(age) {
   const item = careContent[age];
   tabs.forEach(tab => {
@@ -76,6 +77,11 @@ checks.forEach(input => input.addEventListener('change', updateProgress));
 updateProgress();
 
 photo.addEventListener('error', () => {
-  photo.src = 'assets/familia-sombra.png';
+  photo.src = publishedCover;
   photo.alt = 'Familia peruana descansando y tomando agua a la sombra';
+}, { once: true });
+
+const heroPhoto = document.querySelector('.hero-photo');
+heroPhoto.addEventListener('error', () => {
+  heroPhoto.src = publishedCover;
 }, { once: true });
